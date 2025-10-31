@@ -1,4 +1,6 @@
 import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
 class ArrayLists{
 public static void main(String[] args) {
     //add,get, modify,delete and remove, Iterate/operation
@@ -27,5 +29,25 @@ System.out.println(list);
 list.set(0, 9);
 System.out.println(list);
 
+
+//delete element
+list.remove(3);
+System.out.println(list);
+
+
+//count , size of arraylist
+System.out.println(list.size());
+
+
+
+//loops
+for (int i = 0; i < list.size(); i++) {
+    System.out.println(list.get(i));
+}
+
+
+//sorting
+Collections.sort(list);
+System.out.println(list);
 }
 }
